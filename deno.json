@@ -1,6 +1,6 @@
 {
   "name": "@ora-space/claude-agent",
-  "version": "0.3.49",
+  "version": "0.3.50",
   "exports": "./src/main.ts",
   "minimumDependencyAge": 0,
   "imports": {
